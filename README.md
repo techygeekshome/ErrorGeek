@@ -9,10 +9,10 @@
 [![Version](https://img.shields.io/github/v/release/techygeekshome/ErrorGeek?label=version&color=4c9bff)](https://github.com/techygeekshome/ErrorGeek/releases)
 [![Platform](https://img.shields.io/badge/browser-Chrome%20%7C%20Edge%20%7C%20Firefox-0078d4)](#%EF%B8%8F-download--install)
 [![License](https://img.shields.io/badge/license-GPL--3.0-3fb950)](LICENSE)
-[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info)
+[![Made by TechyGeeksHome](https://img.shields.io/badge/made%20by-TechyGeeksHome-b191f2)](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=errorgeek)
 [![Support on Ko-fi](https://img.shields.io/badge/support-Ko--fi-ff5e5b)](https://ko-fi.com/techygeekshome)
 
-[Download](#%EF%B8%8F-download--install) · [Features](#-what-it-does) · [Privacy](#-privacy) · [Full guide](https://techygeekshome.info/browser-extensions/errorgeek/) · [License](#-license)
+[Download](#%EF%B8%8F-download--install) · [Features](#-what-it-does) · [Privacy](#-privacy) · [Full guide](https://techygeekshome.info/browser-extensions/errorgeek/?utm_source=github&utm_medium=referral&utm_campaign=errorgeek) · [License](#-license)
 
 </div>
 
@@ -26,7 +26,7 @@
 
 Look up any Windows error code in a second, without leaving the page. Type or paste a code, or select one on any web page and right-click **Look up error code**. ErrorGeek shows the name, the meaning, how the number breaks down and, for common codes, what to try first. It all comes from a list built into the extension, so it works offline.
 
-The full guide, with every step explained, is on [TechyGeeksHome](https://techygeekshome.info/browser-extensions/errorgeek/).
+The full guide, with every step explained, is on [TechyGeeksHome](https://techygeekshome.info/browser-extensions/errorgeek/?utm_source=github&utm_medium=referral&utm_campaign=errorgeek).
 
 ## 📸 Screenshots
 
@@ -117,7 +117,7 @@ ErrorGeek is free and always will be. If it saved you some time, you can [buy us
 
 ## 🐛 Support & contributing
 
-Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/ErrorGeek/issues) or [get in touch](https://techygeekshome.info/contact/). Pull requests are welcome.
+Found a bug or have a request? [Open an issue](https://github.com/techygeekshome/ErrorGeek/issues) or [get in touch](https://techygeekshome.info/contact/?utm_source=github&utm_medium=referral&utm_campaign=errorgeek). Pull requests are welcome.
 
 ## 📄 License
 
@@ -125,7 +125,7 @@ GPL-3.0. Free for everyone, including commercial use.
 
 The error list is built from open source projects: Wine (LGPL-2.1-or-later), ReactOS (GPL-2.0-or-later) and mingw-w64 (public domain). See `LICENSE-data.txt` for the exact files and versions. No text was copied from Microsoft documentation: the notes and fix tips are our own words.
 
-ErrorGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome.info). It is not made by or connected to Microsoft. Windows, Configuration Manager and Intune are trademarks of Microsoft.
+ErrorGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=errorgeek). It is not made by or connected to Microsoft. Windows, Configuration Manager and Intune are trademarks of Microsoft.
 
 © 2026 TechyGeeksHome.
 
@@ -133,8 +133,8 @@ ErrorGeek is an independent tool made by [TechyGeeksHome](https://techygeekshome
 
 <div align="center">
 
-Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info)
+Made with ❤️ by [**TechyGeeksHome**](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=errorgeek)
 
-[Website](https://techygeekshome.info) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
+[Website](https://techygeekshome.info/?utm_source=github&utm_medium=referral&utm_campaign=errorgeek) · [YouTube](https://www.youtube.com/channel/UCtEuFj1SMLiuRoucD1hv8dA) · [X](https://x.com/TechyGeeks1) · [Instagram](https://www.instagram.com/andrewarmstrongtgh/)
 
 </div>
