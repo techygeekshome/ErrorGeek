@@ -28,3 +28,8 @@ function onMenuClick(info) {
 }
 api.contextMenus.onClicked.addListener(onMenuClick);
 globalThis.onMenuClick = onMenuClick;
+
+// After an update, the page offers "See what's new" once (links.js). Nothing opens by itself.
+chrome.runtime.onInstalled.addListener((d) => {
+  if (d.reason === 'update' && d.previousVersion !== chrome.runtime.getManifest().version) chrome.storage.local.set({ whatsNew: true });
+});

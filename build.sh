@@ -6,7 +6,7 @@
 #   ErrorGeek-firefox.zip  Firefox package (Firefox manifest, files at the root)
 set -euo pipefail
 cd "$(dirname "$0")"
-FILES="background.js decode.js popup.html popup.css popup.js errors.json LICENSE-data.txt icons"
+FILES="links.js background.js decode.js popup.html popup.css popup.js errors.json LICENSE-data.txt icons"
 OUT=dist; TMP=$(mktemp -d)
 mkdir -p "$OUT"
 rm -f "$OUT"/ErrorGeek*.zip

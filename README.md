@@ -111,6 +111,8 @@ The code in this repo is the Chromium version. `manifest.firefox.json` is the Fi
 
 ErrorGeek has no account, no analytics and sends nothing anywhere. Every lookup happens on your own computer. The only thing it stores is your list of recent lookups, on your own computer.
 
+Guides and See what's new are links to our website. They are built in, and a page opens only when you click one. The link says which extension it came from, so we can count visits. It says nothing about you, and the extension itself sends nothing to us.
+
 ## ☕ Support
 
 ErrorGeek is free and always will be. If it saved you some time, you can [buy us a coffee on Ko-fi](https://ko-fi.com/techygeekshome). Welcome, but never expected.
