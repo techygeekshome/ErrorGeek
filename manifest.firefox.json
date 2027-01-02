@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "ErrorGeek: Windows Error Code Lookup",
   "short_name": "ErrorGeek",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Look up any Windows error code offline: HRESULT, Win32, NTSTATUS and Windows Update codes, with names, meanings and links.",
   "permissions": [
     "contextMenus",
